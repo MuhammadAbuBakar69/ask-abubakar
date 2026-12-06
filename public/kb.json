@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "profile": {
     "login": "MuhammadAbuBakar69",
     "name": "Muhammad Abu-Bakar",
@@ -23,11 +23,11 @@
         "count": 8
       },
       {
-        "name": "Python",
-        "count": 4
+        "name": "CSS",
+        "count": 5
       },
       {
-        "name": "CSS",
+        "name": "Python",
         "count": 4
       }
     ],
@@ -47,33 +47,20 @@
       "topics": [
         "Python",
         "TypeScript",
+        "CSS",
         "JavaScript",
-        "HTML",
-        "CSS"
+        "HTML"
       ],
       "stack": [
         "Python",
         "TypeScript",
+        "CSS",
         "JavaScript",
-        "HTML",
-        "CSS"
+        "HTML"
       ],
       "body": "",
       "url": "https://github.com/MuhammadAbuBakar69",
       "updated": null
-    },
-    {
-      "id": "repo:Mika-Paris",
-      "kind": "repo",
-      "title": "Mika-Paris",
-      "summary": "Cosmetic",
-      "topics": [],
-      "stack": [],
-      "body": "",
-      "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris",
-      "demo": null,
-      "stars": 0,
-      "updated": "2026-12-05"
     },
     {
       "id": "repo:MuhammadAbuBakar69",
@@ -97,11 +84,11 @@
         "python",
         "svg"
       ],
-      "body": "-- ask about me &nbsp;/&nbsp; portfolio &nbsp;/&nbsp; linkedin &nbsp;/&nbsp; github &nbsp;/&nbsp; email muhammadabubakar69@github ~ $ ./stack.sh Frontend Backend & Data AI / Automation Tools & Platforms muhammadabubakar69@github ~ $ ./featured.sh Project What it does Stack Stars :--- :--- :--- ---: Resumind ATS Checker JavaScript 1 booking-system Booking system with calendar and availability JavaScript 1 github-analyzer GitHub profile analyzer with stats via GitHub API JavaScript 1 Festivity Awwward Winning Website CSS 1 Nexora-AI Nexora is an AI API management and usage tracking platform that enables businesses and... TypeScript 0 flowmind-ai Build Intelligent Workflows. Automate Everything. Visual AI workflow automation and aut... JavaScript 0 muhammadabubakar69@github ~ $ ./snake.sh muhammadabubakar69@github ~ $ ./links.sh This README maintains itself. The cover, achievements, graph, streaks and language stats are pulled from the GitHub API every morning, so the numbers are always current. Nothing on this page is a hand-typed claim: if a figure stops being true, it changes on its own.",
+      "body": "-- ask about me &nbsp;/&nbsp; portfolio &nbsp;/&nbsp; linkedin &nbsp;/&nbsp; github &nbsp;/&nbsp; email muhammadabubakar69@github ~ $ ./stack.sh Frontend Backend & Data AI / Automation Tools & Platforms muhammadabubakar69@github ~ $ ./featured.sh Project What it does Stack Stars :--- :--- :--- ---: Resumind ATS Checker JavaScript 1 booking-system Booking system with calendar and availability JavaScript 1 github-analyzer GitHub profile analyzer with stats via GitHub API JavaScript 1 Festivity Awwward Winning Website CSS 1 Mika-Paris Cosmetic HTML 0 Nexora-AI Nexora is an AI API management and usage tracking platform that enables businesses and... TypeScript 0 muhammadabubakar69@github ~ $ ./snake.sh muhammadabubakar69@github ~ $ ./links.sh This README maintains itself. The cover, achievements, graph, streaks and language stats are pulled from the GitHub API every morning, so the numbers are always current. Nothing on this page is a hand-typed claim: if a figure stops being true, it changes on its own.",
       "url": "https://github.com/MuhammadAbuBakar69/MuhammadAbuBakar69",
       "demo": null,
       "stars": 0,
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "id": "repo:growthpilot-ai",
@@ -137,6 +124,21 @@
       "url": "https://github.com/MuhammadAbuBakar69/growthpilot-ai",
       "demo": "https://muhammadabubakar69.github.io/growthpilot-ai/",
       "stars": 0,
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "repo:Mika-Paris",
+      "kind": "repo",
+      "title": "Mika-Paris",
+      "summary": "Cosmetic",
+      "topics": [],
+      "stack": [
+        "CSS"
+      ],
+      "body": "Mika Paris • Skincare — \"Your Skin Breathe\" Design System An award-winning, luxury editorial skincare e-commerce website inspired by contemporary high-fashion organic beauty design (as featured in the showcase video). --- 🌟 Key Features & Design Sections 1. Refined Editorial Header : - Minimalist SKINCARE • MIKA PARIS logo. - Floating segmented pill navigation: Shop , Products , Facial Kits , About us . - Utility triggers: Instant live product Search, Wishlist modal view & counter, and Slide-out Cart with dynamic badge counter. 2. Hero Section (\"Your Skin Breathe\") : - Grand editorial serif display headline. - Pill CTA button ( Shop Now ) with circular arrow button ↗ and hand-drawn organic scribble doodle accent. - Interactive Bento Grid : - Pastel Blush Card : \"Best Selling Products\" + quick action link. - Social Proof Card : Overlapping client avatar portraits + \"Learn More\". - Metrics Card : 5.2K 5-star verified client reviews. - Brand Geometry Card : Connected organic wireframe capsule loop motif. - Large rounded portrait card featuring radiant glowing skin with floating action badge. 3. Section 2: \"Shop By Categories\" : - Centered editorial title with an animated rotating circular badge: • NATURAL INGREDIENTS • ORGANIC BEAUTY • . - Pill-grid geometric background pattern. - 4 category cards ( Active Face Washes , Bio-Active Serums , Scrubs & Enzyme Masks , SPF 30 & Body Ca",
+      "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris",
+      "demo": "https://mika-paris.vercel.app",
+      "stars": 0,
       "updated": "2026-12-05"
     },
     {
@@ -152,7 +154,7 @@
       "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
       "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
       "stars": 0,
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     {
       "id": "repo:Nexora-AI",
@@ -444,21 +446,6 @@
       "updated": "2026-08-11"
     },
     {
-      "id": "repo:kanban-board",
-      "kind": "repo",
-      "title": "kanban-board",
-      "summary": "Drag-and-drop Kanban board for task management",
-      "topics": [],
-      "stack": [
-        "JavaScript"
-      ],
-      "body": "",
-      "url": "https://github.com/MuhammadAbuBakar69/kanban-board",
-      "demo": null,
-      "stars": 0,
-      "updated": "2026-08-11"
-    },
-    {
       "id": "repo:expense-splitter",
       "kind": "repo",
       "title": "expense-splitter",
@@ -469,6 +456,21 @@
       ],
       "body": "",
       "url": "https://github.com/MuhammadAbuBakar69/expense-splitter",
+      "demo": null,
+      "stars": 0,
+      "updated": "2026-08-11"
+    },
+    {
+      "id": "repo:kanban-board",
+      "kind": "repo",
+      "title": "kanban-board",
+      "summary": "Drag-and-drop Kanban board for task management",
+      "topics": [],
+      "stack": [
+        "JavaScript"
+      ],
+      "body": "",
+      "url": "https://github.com/MuhammadAbuBakar69/kanban-board",
       "demo": null,
       "stars": 0,
       "updated": "2026-08-11"
