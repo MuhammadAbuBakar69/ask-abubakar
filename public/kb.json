@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "profile": {
     "login": "MuhammadAbuBakar69",
     "name": "Muhammad Abu-Bakar",
     "location": null,
     "status": "open to work",
     "counts": {
-      "repos": 74,
-      "described": 74
+      "repos": 75,
+      "described": 75
     },
     "languages": [
       {
         "name": "JavaScript",
-        "count": 41
+        "count": 42
       },
       {
         "name": "HTML",
@@ -45,22 +45,37 @@
       "title": "Muhammad Abu-Bakar",
       "summary": "Full Stack AI Integration Developer | React • Next.js • Node.js | OpenAI • LangChain • AI Agents • RAG Most used language: JavaScript.",
       "topics": [
+        "JavaScript",
         "Python",
         "TypeScript",
-        "JavaScript",
         "CSS",
         "HTML"
       ],
       "stack": [
+        "JavaScript",
         "Python",
         "TypeScript",
-        "JavaScript",
         "CSS",
         "HTML"
       ],
       "body": "",
       "url": "https://github.com/MuhammadAbuBakar69",
       "updated": null
+    },
+    {
+      "id": "repo:eden-dashboard",
+      "kind": "repo",
+      "title": "eden-dashboard",
+      "summary": "For Analaytist",
+      "topics": [],
+      "stack": [
+        "JavaScript"
+      ],
+      "body": "React + Vite This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules. Currently, two official plugins are available: - @vitejs/plugin-react uses Oxc - @vitejs/plugin-react-swc uses SWC React Compiler The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see this documentation. Expanding the Oxlint configuration If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the TS template for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.",
+      "url": "https://github.com/MuhammadAbuBakar69/eden-dashboard",
+      "demo": null,
+      "stars": 0,
+      "updated": "2026-12-12"
     },
     {
       "id": "repo:MuhammadAbuBakar69",
@@ -88,7 +103,7 @@
       "url": "https://github.com/MuhammadAbuBakar69/MuhammadAbuBakar69",
       "demo": null,
       "stars": 0,
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "id": "repo:growthpilot-ai",
@@ -124,6 +139,21 @@
       "url": "https://github.com/MuhammadAbuBakar69/growthpilot-ai",
       "demo": "https://muhammadabubakar69.github.io/growthpilot-ai/",
       "stars": 0,
+      "updated": "2026-12-12"
+    },
+    {
+      "id": "repo:Nexora-AI",
+      "kind": "repo",
+      "title": "Nexora-AI",
+      "summary": "Nexora is an AI API management and usage tracking platform that enables businesses and developers to manage AI models, distribute API access, allocate token credits, monitor consumption, and control usage through centralized customer and admin dashboards.",
+      "topics": [],
+      "stack": [
+        "TypeScript"
+      ],
+      "body": "",
+      "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI",
+      "demo": "https://nexora-ai-flame-xi.vercel.app",
+      "stars": 0,
       "updated": "2026-12-11"
     },
     {
@@ -139,22 +169,7 @@
       "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
       "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
       "stars": 0,
-      "updated": "2026-12-10"
-    },
-    {
-      "id": "repo:Nexora-AI",
-      "kind": "repo",
-      "title": "Nexora-AI",
-      "summary": "Nexora is an AI API management and usage tracking platform that enables businesses and developers to manage AI models, distribute API access, allocate token credits, monitor consumption, and control usage through centralized customer and admin dashboards.",
-      "topics": [],
-      "stack": [
-        "TypeScript"
-      ],
-      "body": "",
-      "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI",
-      "demo": "https://nexora-ai-flame-xi.vercel.app",
-      "stars": 0,
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "repo:Mika-Paris",
@@ -409,7 +424,7 @@
       "stack": [
         "JavaScript"
       ],
-      "body": "Booking System Starter Code An interactive appointment & calendar booking interface built with React and localStorage. Features - Monthly Calendar Grid : Render current month with date picker and navigation. - Slot Selector : View available time slots for selected dates. - Booking Modal : Reserve slots with name, email, service choice, and optional notes. - Unavailable Slots : Booked slots show as disabled and styled as unavailable. - LocalStorage Persistence : Maintains state across page reloads. - Upcoming Bookings Sidebar : View active reservations with cancel functionality. Files - booking-system App.jsx - booking-system App.css - booking-system README.md",
+      "body": "",
       "url": "https://github.com/MuhammadAbuBakar69/booking-system",
       "demo": null,
       "stars": 1,
