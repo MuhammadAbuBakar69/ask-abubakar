@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "profile": {
     "login": "MuhammadAbuBakar69",
     "name": "Muhammad Abu-Bakar",
@@ -45,16 +45,16 @@
       "title": "Muhammad Abu-Bakar",
       "summary": "Full Stack AI Integration Developer | React • Next.js • Node.js | OpenAI • LangChain • AI Agents • RAG Most used language: JavaScript.",
       "topics": [
-        "JavaScript",
-        "Python",
         "TypeScript",
+        "Python",
+        "JavaScript",
         "CSS",
         "HTML"
       ],
       "stack": [
-        "JavaScript",
-        "Python",
         "TypeScript",
+        "Python",
+        "JavaScript",
         "CSS",
         "HTML"
       ],
@@ -63,19 +63,19 @@
       "updated": null
     },
     {
-      "id": "repo:eden-dashboard",
+      "id": "repo:Power-Digitizing",
       "kind": "repo",
-      "title": "eden-dashboard",
-      "summary": "For Analaytist",
+      "title": "Power-Digitizing",
+      "summary": "new design",
       "topics": [],
       "stack": [
-        "JavaScript"
+        "TypeScript"
       ],
-      "body": "edenrobe — Store Analytics & Role-Based Dashboard Production-ready Shopify store analytics, order management, financial ledger, and role-based user access dashboard built with React 19 , Vite 8 , Recharts , and Supabase . Features - Live Supabase Store Integration : - Fast indexed queries across shopify orders (30,000+ orders), shopify order items , and shopify customers , with realtime postgres changes updates and server-side search across all orders. - Pakistani Rupees ( PKR / Rs. , K , Lac , Cr ) formatting with Asia/Karachi ( PKT ) Today vs. Yesterday KPI comparisons, plus optional USD toggle in Settings. - Drag-and-Drop Customization : - Drag & Drop Logo : Drop any PNG/SVG/JPG/WebP onto the sidebar logo header (or in Settings) to rebrand instantly, or reset to the default edenrobe logo. - Customize Widget Mode : Drag and drop KPI cards and dashboard sections to reorder (with accessible keyboard move controls and show/hide toggles). - Role-Based Access Control (RBAC) : - Admin : Unrestricted access to all views, financial analytics, API configuration, drag-and-drop customization, and Users & Roles management. - Finance User : Full access to financial KPIs, Income/Expense analytics, Transactions ledger, and CSV exports. - Order Manager : Access to the Order List, 30,000+ Supabase order search, delivery addresses, fulfillment updates, and product stock. - Custom Roles : Creat",
-      "url": "https://github.com/MuhammadAbuBakar69/eden-dashboard",
-      "demo": "https://eden-dashboard-mocha.vercel.app",
+      "body": "Multi-site platform (Power Digitizing + tenants) One Next.js codebase, many websites. The request hostname selects a site config; components never hardcode a brand. Run Locally every hostname falls back to DEFAULT SITE ID . To test another tenant, use its domain, e.g. add 127.0.0.1 client-001.example.com to your hosts file and open http://client-001.example.com:3000 . How tenants resolve middleware.ts forwards the hostname - lib/tenant.ts matches it against domains in config/sites/ (exact, or .sub.domain.com wildcards) - layout injects theme CSS variables, fonts, metadata and JSON-LD - shared components render that site's data. Add a site 1. Copy config/sites/client-001.ts , change id, domains, theme, content. 2. Register it in config/sites/index.ts . 3. Point the domain at your deployment and add it as a domain in your host (Vercel: Project Domains). The config is validated with Zod at build time; an invalid colour or missing field fails the build. Theme and fonts Colours are tokens ( background , primary , accent , ...) mapped to CSS variables. Fonts are chosen by key from lib/fonts.ts (next/font needs static declarations); add a font there and to FONT KEYS . Not built yet (next steps) Header/hero GSAP and Framer Motion polish, patches/portfolio/blog/process/testimonials/stats sections, service detail pages, quote form with uploads and Resend emails, analytics scripts, legal ",
+      "url": "https://github.com/MuhammadAbuBakar69/Power-Digitizing",
+      "demo": "https://power-digitizing.vercel.app",
       "stars": 0,
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
     },
     {
       "id": "repo:MuhammadAbuBakar69",
@@ -103,7 +103,22 @@
       "url": "https://github.com/MuhammadAbuBakar69/MuhammadAbuBakar69",
       "demo": null,
       "stars": 0,
-      "updated": "2026-12-13"
+      "updated": "2026-12-14"
+    },
+    {
+      "id": "repo:eden-dashboard",
+      "kind": "repo",
+      "title": "eden-dashboard",
+      "summary": "For Analaytist",
+      "topics": [],
+      "stack": [
+        "JavaScript"
+      ],
+      "body": "edenrobe — Store Analytics & Role-Based Dashboard Production-ready Shopify store analytics, order management, financial ledger, and role-based user access dashboard built with React 19 , Vite 8 , Recharts , and Supabase . Features - Live Supabase Store Integration : - Fast indexed queries across shopify orders (30,000+ orders), shopify order items , and shopify customers , with realtime postgres changes updates and server-side search across all orders. - Pakistani Rupees ( PKR / Rs. , K , Lac , Cr ) formatting with Asia/Karachi ( PKT ) Today vs. Yesterday KPI comparisons, plus optional USD toggle in Settings. - Drag-and-Drop Customization : - Drag & Drop Logo : Drop any PNG/SVG/JPG/WebP onto the sidebar logo header (or in Settings) to rebrand instantly, or reset to the default edenrobe logo. - Customize Widget Mode : Drag and drop KPI cards and dashboard sections to reorder (with accessible keyboard move controls and show/hide toggles). - Role-Based Access Control (RBAC) : - Admin : Unrestricted access to all views, financial analytics, API configuration, drag-and-drop customization, and Users & Roles management. - Finance User : Full access to financial KPIs, Income/Expense analytics, Transactions ledger, and CSV exports. - Order Manager : Access to the Order List, 30,000+ Supabase order search, delivery addresses, fulfillment updates, and product stock. - Custom Roles : Creat",
+      "url": "https://github.com/MuhammadAbuBakar69/eden-dashboard",
+      "demo": "https://eden-dashboard-mocha.vercel.app",
+      "stars": 0,
+      "updated": "2026-12-14"
     },
     {
       "id": "repo:ask-abubakar",
@@ -118,7 +133,7 @@
       "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
       "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
       "stars": 0,
-      "updated": "2026-12-12"
+      "updated": "2026-12-13"
     },
     {
       "id": "repo:growthpilot-ai",
@@ -185,21 +200,6 @@
       "demo": "https://mika-paris.vercel.app",
       "stars": 0,
       "updated": "2026-12-05"
-    },
-    {
-      "id": "repo:Power-Digitizing",
-      "kind": "repo",
-      "title": "Power-Digitizing",
-      "summary": "new design",
-      "topics": [],
-      "stack": [
-        "TypeScript"
-      ],
-      "body": "Multi-site platform (Power Digitizing + tenants) One Next.js codebase, many websites. The request hostname selects a site config; components never hardcode a brand. Run Locally every hostname falls back to DEFAULT SITE ID . To test another tenant, use its domain, e.g. add 127.0.0.1 client-001.example.com to your hosts file and open http://client-001.example.com:3000 . How tenants resolve middleware.ts forwards the hostname - lib/tenant.ts matches it against domains in config/sites/ (exact, or .sub.domain.com wildcards) - layout injects theme CSS variables, fonts, metadata and JSON-LD - shared components render that site's data. Add a site 1. Copy config/sites/client-001.ts , change id, domains, theme, content. 2. Register it in config/sites/index.ts . 3. Point the domain at your deployment and add it as a domain in your host (Vercel: Project Domains). The config is validated with Zod at build time; an invalid colour or missing field fails the build. Theme and fonts Colours are tokens ( background , primary , accent , ...) mapped to CSS variables. Fonts are chosen by key from lib/fonts.ts (next/font needs static declarations); add a font there and to FONT KEYS . Not built yet (next steps) Header/hero GSAP and Framer Motion polish, patches/portfolio/blog/process/testimonials/stats sections, service detail pages, quote form with uploads and Resend emails, analytics scripts, legal ",
-      "url": "https://github.com/MuhammadAbuBakar69/Power-Digitizing",
-      "demo": "https://power-digitizing.vercel.app",
-      "stars": 0,
-      "updated": "2026-11-20"
     },
     {
       "id": "repo:flowmind-ai",
