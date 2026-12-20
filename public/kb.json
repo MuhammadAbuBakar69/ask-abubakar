@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "profile": {
     "login": "MuhammadAbuBakar69",
     "name": "Muhammad Abu-Bakar",
@@ -46,15 +46,15 @@
       "summary": "Full Stack AI Integration Developer | React • Next.js • Node.js | OpenAI • LangChain • AI Agents • RAG Most used language: JavaScript.",
       "topics": [
         "Python",
-        "TypeScript",
         "JavaScript",
+        "TypeScript",
         "CSS",
         "HTML"
       ],
       "stack": [
         "Python",
-        "TypeScript",
         "JavaScript",
+        "TypeScript",
         "CSS",
         "HTML"
       ],
@@ -88,6 +88,21 @@
       "url": "https://github.com/MuhammadAbuBakar69/MuhammadAbuBakar69",
       "demo": null,
       "stars": 0,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "repo:ask-abubakar",
+      "kind": "repo",
+      "title": "ask-abubakar",
+      "summary": "Ask about Muhammad Abu-Bakar and his repositories. Answers are retrieved from public repo data and cite their source.",
+      "topics": [],
+      "stack": [
+        "JavaScript"
+      ],
+      "body": "Ask about Abu-Bakar A public page where anyone can ask about Muhammad Abu-Bakar and his repositories, and get an answer that cites its source. Live: https://muhammadabubakar69.github.io/ask-abubakar/ What it is, precisely A retrieval engine, not a language model. lib/retrieval.mjs scores every knowledge-base entry against the question and composes an answer from the winning entry's own fields. scripts/build-kb.mjs rebuilds that knowledge base from the GitHub API every day, so answers cannot drift from the code. Why not an LLM: a public page cannot hold a provider key, a proxy costs money per visitor, and a model would occasionally invent a project that does not exist. On a question about what someone has built, a lookup is both cheaper and more truthful. The engine returns insufficient rather than guessing: ask it about Rust firmware and it says it does not know. Guarantees - Every answer shows the repository it came from. - Unknown or unsupported questions refuse explicitly, with a low-confidence marker. - Nothing is fetched from a third party at runtime. The page reads one local JSON file. Local development Adding a language model later The honest place for one is a serverless function holding the key, and only to rephrase what retrieval already found. Concretely: keep answer() as the source of truth, POST {question, hits} to the function, and reject any response that introdu",
+      "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
+      "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
+      "stars": 0,
       "updated": "2026-12-19"
     },
     {
@@ -102,21 +117,6 @@
       "body": "",
       "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI",
       "demo": "https://nexora-ai-flame-xi.vercel.app",
-      "stars": 0,
-      "updated": "2026-12-18"
-    },
-    {
-      "id": "repo:ask-abubakar",
-      "kind": "repo",
-      "title": "ask-abubakar",
-      "summary": "Ask about Muhammad Abu-Bakar and his repositories. Answers are retrieved from public repo data and cite their source.",
-      "topics": [],
-      "stack": [
-        "JavaScript"
-      ],
-      "body": "Ask about Abu-Bakar A public page where anyone can ask about Muhammad Abu-Bakar and his repositories, and get an answer that cites its source. Live: https://muhammadabubakar69.github.io/ask-abubakar/ What it is, precisely A retrieval engine, not a language model. lib/retrieval.mjs scores every knowledge-base entry against the question and composes an answer from the winning entry's own fields. scripts/build-kb.mjs rebuilds that knowledge base from the GitHub API every day, so answers cannot drift from the code. Why not an LLM: a public page cannot hold a provider key, a proxy costs money per visitor, and a model would occasionally invent a project that does not exist. On a question about what someone has built, a lookup is both cheaper and more truthful. The engine returns insufficient rather than guessing: ask it about Rust firmware and it says it does not know. Guarantees - Every answer shows the repository it came from. - Unknown or unsupported questions refuse explicitly, with a low-confidence marker. - Nothing is fetched from a third party at runtime. The page reads one local JSON file. Local development Adding a language model later The honest place for one is a serverless function holding the key, and only to rephrase what retrieval already found. Concretely: keep answer() as the source of truth, POST {question, hits} to the function, and reject any response that introdu",
-      "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
-      "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
       "stars": 0,
       "updated": "2026-12-18"
     },
