@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "profile": {
     "login": "MuhammadAbuBakar69",
     "name": "Muhammad Abu-Bakar",
     "location": null,
     "status": "open to work",
     "counts": {
-      "repos": 75,
-      "described": 75
+      "repos": 76,
+      "described": 76
     },
     "languages": [
       {
         "name": "JavaScript",
-        "count": 42
+        "count": 43
       },
       {
         "name": "HTML",
@@ -88,6 +88,21 @@
       "url": "https://github.com/MuhammadAbuBakar69/MuhammadAbuBakar69",
       "demo": null,
       "stars": 0,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "repo:kai",
+      "kind": "repo",
+      "title": "kai",
+      "summary": "KAI — Personal AI Desktop Agent. Voice-controlled Windows/macOS assistant powered by Google Gemini (MIT, derived from Jiwa/Opensky).",
+      "topics": [],
+      "stack": [
+        "JavaScript"
+      ],
+      "body": "KAI KAI — Personal AI Desktop Agent Control your Windows PC or Mac by voice, in Hindi, English or Hinglish , with Google Gemini as the intelligence. KAI listens, looks at your screen when you ask it to, and carries out what you ask: opening apps, arranging windows, clicking the right control, typing, scrolling and saving screenshots. It runs as a normal desktop app. Your API key stays on your machine, encrypted by the operating system. Download Latest release — v0.1.0, built by CI on Windows and macOS runners. Platform Installer Portable --- --- --- Windows 10/11 x64 KAI-Windows-Setup.exe (131 MB) KAI-Windows-Portable.zip (166 MB) macOS Apple silicon KAI-Mac-AppleSilicon.dmg (135 MB) KAI- -mac-arm64.zip (131 MB) Exact asset names in the release: KAI- -win-x64-Setup.exe , KAI- -win-x64.zip , KAI- -mac-arm64.dmg , KAI- -mac-arm64.zip , plus the friendly copies KAI-Windows-Setup.exe , KAI-Windows-Portable.zip and KAI-Mac-AppleSilicon.dmg . is the release version, currently 0.1.0 . The Windows build is unsigned and the macOS build is ad-hoc signed and not notarized , so both need the usual first-launch confirmation. See docs/guide.md for the steps. These installers were produced and checksum-verified by the release workflow. They have not been hand-tested on Windows or macOS hardware by the maintainer; see Verification status. What KAI does - Voice control — wake phrase (\"Hey KAI\")",
+      "url": "https://github.com/MuhammadAbuBakar69/kai",
+      "demo": null,
+      "stars": 0,
       "updated": "2026-12-21"
     },
     {
@@ -103,7 +118,7 @@
       "url": "https://github.com/MuhammadAbuBakar69/ask-abubakar",
       "demo": "https://muhammadabubakar69.github.io/ask-abubakar/",
       "stars": 0,
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "repo:Nexora-AI",
@@ -409,7 +424,7 @@
       "stack": [
         "JavaScript"
       ],
-      "body": "GitHub Profile Analyzer React Component An interactive GitHub Profile Analyzer dashboard built with React and custom dark-theme CSS using the official GitHub REST API. Features - User Search : Instant lookup for any public GitHub user account - Profile Summary : Displays avatar, bio, location, company, blog, creation date, and followers/following metrics - Aggregated Stats : Shows public repository counts, total accumulated stars, total forks, and top programming languages - Repository List : Interactive grid displaying repository cards with description, language badge, star count, fork count, and direct GitHub links - Sorting Options : Sort repos by Most Stars, Most Forks, or Recently Updated - Error & Loading States : Clean indicators for non-existent users, API rate limits, or network issues Setup and Usage 1. Add github-analyzer App.jsx and github-analyzer App.css to your Vite React workspace. 2. Render the component in src/main.jsx : 3. Run Vite dev server:",
+      "body": "",
       "url": "https://github.com/MuhammadAbuBakar69/github-analyzer",
       "demo": null,
       "stars": 1,
